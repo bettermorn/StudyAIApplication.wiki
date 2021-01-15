@@ -25,3 +25,10 @@ Welcome to the StudyAIApplication wiki!
 * 了解如何打造人工智能开发及运维团队
 ## 对投资人，能
 * 增强判断项目及团队的能力
+
+
+# 参考学习资料
+## 台大李宏毅教授课程
+数学解释非常清楚，
+视频：https://www.bilibili.com/video/BV1JE411g7XF
+课程网站：http://speech.ee.ntu.edu.tw/~tlkagk/courses_ML20.html
