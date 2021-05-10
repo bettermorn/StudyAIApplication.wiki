@@ -29,6 +29,8 @@ Welcome to the StudyAIApplication wiki!
 
 # 参考学习资料
 ## 台大李宏毅教授课程
-数学解释非常清楚，
-视频：https://www.bilibili.com/video/BV1JE411g7XF
-课程网站：http://speech.ee.ntu.edu.tw/~tlkagk/courses_ML20.html
+课程特点：数学解释非常清楚，还有练习代码可参考
+* 视频：https://www.bilibili.com/video/BV1JE411g7XF
+* 2020机器学习课程网站：https://speech.ee.ntu.edu.tw/~hylee/ml/2020-spring.html
+* 2021机器学习课程网站：https://speech.ee.ntu.edu.tw/~hylee/ml/2021-spring.html
+
